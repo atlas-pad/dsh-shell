@@ -51,7 +51,7 @@ execFileSync(tscBin, ["-p", path.join(root, "tsconfig.json")], {
 console.log(
   JSON.stringify(
     {
-      package: "dsh-shell",
+      package: "dsh-ui-shell",
       jsBytes,
       cssBytes,
       typesEntry: fs.existsSync(path.join(distDir, "index.d.ts")),

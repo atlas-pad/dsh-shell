@@ -1,4 +1,4 @@
-# dsh-shell
+# dsh-ui-shell
 
 Standalone, interactive **DSH-style** light desktop/web demo shell for React.
 
@@ -7,15 +7,15 @@ Showcase your web app, MCP App side panel, or plugin workflow inside a clean DSH
 ## Install
 
 ```bash
-npm install dsh-shell lucide-react
+npm install dsh-ui-shell lucide-react
 ```
 
 ## Quick Start
 
 ```tsx
 import { useRef, useState } from "react";
-import { DshShell, DshToolRow } from "dsh-shell";
-import "dsh-shell/style.css";
+import { DshShell, DshToolRow } from "dsh-ui-shell";
+import "dsh-ui-shell/style.css";
 
 export function Demo() {
   const messagesRef = useRef<HTMLDivElement>(null);
@@ -54,7 +54,7 @@ export function Demo() {
 
 ## Brand Notice
 
-`dsh-shell` is an independent open-source UI shell inspired by the DSH (DeepSeek Harness) ecosystem. It uses the abbreviated `DSH` designation and neutral default artwork, and is not affiliated with or endorsed by DeepSeek.
+`dsh-ui-shell` is an independent open-source UI shell inspired by the DSH (DeepSeek Harness) ecosystem. It uses the abbreviated `DSH` designation and neutral default artwork, and is not affiliated with or endorsed by DeepSeek.
 
 ## License
 

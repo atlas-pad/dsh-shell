@@ -1,5 +1,5 @@
 {
-  "name": "dsh-shell",
+  "name": "dsh-ui-shell",
   "version": "0.1.0",
   "description": "Standalone, interactive DSH-style light desktop/web demo shell for React.",
   "license": "MIT",
@@ -9,7 +9,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/atlas-pad/dsh-shell.git"
+    "url": "git+https://github.com/atlas-pad/dsh-shell.git"
   },
   "homepage": "https://github.com/atlas-pad/dsh-shell",
   "bugs": {
