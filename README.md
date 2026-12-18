@@ -1,5 +1,7 @@
 # dsh-ui-shell
 
+[![npm version](https://img.shields.io/npm/v/@atlas-pad/dsh-shell?color=1f4d3a)](https://www.npmjs.com/package/@atlas-pad/dsh-shell) [![License: MIT](https://img.shields.io/badge/License-MIT-ffdc4a.svg)](./LICENSE) [![Live Demo](https://img.shields.io/badge/Live_Demo-atlaspad.ai-1f4d3a)](https://atlaspad.ai) [![Discord](https://img.shields.io/badge/Discord-Join-5865F2)](https://discord.gg/yRRkJKAUc)
+
 Standalone, interactive **DSH-style** light desktop/web demo shell for React.
 
 Showcase your web app, MCP App side panel, or plugin workflow inside a clean DSH-inspired interface right on your landing page or docs—zero backend and zero live LLM calls required.
@@ -14,8 +16,8 @@ npm install dsh-ui-shell lucide-react
 
 ```tsx
 import { useRef, useState } from "react";
-import { DshShell, DshToolRow } from "dsh-ui-shell";
-import "dsh-ui-shell/style.css";
+import { DshShell, DshToolRow } from "@atlas-pad/dsh-shell";
+import "@atlas-pad/dsh-shell/style.css";
 
 export function Demo() {
   const messagesRef = useRef<HTMLDivElement>(null);

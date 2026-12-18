@@ -1,5 +1,5 @@
 {
-  "name": "dsh-ui-shell",
+  "name": "@atlas-pad/dsh-shell",
   "version": "0.1.0",
   "description": "Standalone, interactive DSH-style light desktop/web demo shell for React.",
   "license": "MIT",
@@ -32,12 +32,14 @@
   ],
   "keywords": [
     "dsh",
-    "agent",
-    "demo",
-    "shell",
-    "interactive",
+    "deepseek",
+    "deepseek-harness",
     "react",
-    "mcp-apps"
+    "interactive-demo",
+    "product-demo",
+    "ai-agent",
+    "mcp-apps",
+    "atlaspad"
   ],
   "peerDependencies": {
     "lucide-react": ">=0.400.0",
@@ -62,5 +64,8 @@
     "prepare": "npm run build",
     "typecheck": "tsc --noEmit",
     "test": "tsx --test tests/*.test.ts"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
